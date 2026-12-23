@@ -10,6 +10,16 @@
   height: 2em;
 }
 
+/* form field borders need 3:1 contrast with the background */
+.form-control {
+  border-color: #80878f;
+}
+
+/* bootstrap's default link color is below 4.5:1 with white */
+a {
+  color: #1f6eb2;
+}
+
 .ood-nav {
 
 }
