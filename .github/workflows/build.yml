@@ -98,6 +98,8 @@ jobs:
             OOD_PACKAGING_DIST: ${{ matrix.dist }}
             OOD_PACKAGING_ARCH: ${{ matrix.arch }}
             OOD_PACKAGING_DEBUG: 'true'
+            OOD_REPO_PASSWORD: ${{ secrets.OOD_OSC_EARLY_ACCESS_PASSWORD }}
+            OOD_REPO_USERNAME: ${{ secrets.OOD_OSC_EARLY_ACCESS_USERNAME }}
       - name: Upload package
         uses: actions/upload-artifact@v4
         with:
@@ -207,3 +209,5 @@ jobs:
             OOD_PACKAGING_DEBUG: 'true'
             BEAKER_set: ${{ matrix.dist }}
             OOD_BUILD_REPO: ${{ matrix.version }}
+            OOD_REPO_PASSWORD: ${{ secrets.OOD_OSC_EARLY_ACCESS_PASSWORD }}
+            OOD_REPO_USERNAME: ${{ secrets.OOD_OSC_EARLY_ACCESS_USERNAME }}
