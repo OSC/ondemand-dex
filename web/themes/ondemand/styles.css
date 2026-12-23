@@ -15,20 +15,9 @@
   border-color: #80878f;
 }
 
-/* bootstrap's defaults are below 4.5:1 with white */
+/* bootstrap's default link color is below 4.5:1 with white */
 a {
   color: #1f6eb2;
-}
-
-.btn-success {
-  background-color: #1e7e34;
-  border-color: #1e7e34;
-}
-
-.btn-success:hover,
-.btn-success:focus {
-  background-color: #1c7430;
-  border-color: #19692c;
 }
 
 .ood-nav {
