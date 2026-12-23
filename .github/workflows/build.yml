@@ -56,6 +56,7 @@ jobs:
     name: Build test ${{ matrix.version }} for ${{ matrix.dist }}-${{ matrix.arch }}
     env:
       OOD_REPO_PASSWORD: ${{ secrets.OOD_OSC_EARLY_ACCESS_PASSWORD }}
+      OOD_REPO_USERNAME: ${{ secrets.OOD_OSC_EARLY_ACCESS_USERNAME }}
     steps:
       - name: Checkout ${{ github.sha	}}
         uses: actions/checkout@v4
@@ -135,6 +136,7 @@ jobs:
     name: Test OnDemand on ${{ matrix.dist }}-${{ matrix.arch }}
     env:
       OOD_REPO_PASSWORD: ${{ secrets.OOD_OSC_EARLY_ACCESS_PASSWORD }}
+      OOD_REPO_USERNAME: ${{ secrets.OOD_OSC_EARLY_ACCESS_USERNAME }}
     steps:
       - name: Checkout ${{ github.sha	}}
         uses: actions/checkout@v4
